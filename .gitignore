@@ -1,0 +1,11 @@
+# Binary
+todo-cli
+
+# Data file
+todos.json
+
+# IDE
+.idea/
+
+# OS files
+.DS_Store
